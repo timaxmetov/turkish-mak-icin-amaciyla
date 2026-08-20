@@ -1,0 +1,1446 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>-mak için / -mak amacıyla — придаточные цели в турецком</title>
+<meta name="description" content="Интерактивный урок турецкого: конструкции цели -mak için и -mak amacıyla. Тренажёр, озвучка, видео с упражнениями, трекер прогресса.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F4F7;
+  --white:#fff;
+  --pink-bg:#FDECEE;
+  --pink:#FFD9DD;
+  --pink-deep:#FFC3C9;
+  --coral:#F4827F;
+  --coral-strong:#EC6B68;
+  --yellow:#FFB629;
+  --yellow-deep:#F5A314;
+  --ink:#2E2E38;
+  --ink-mid:#5A6070;
+  --ink-soft:#8E94A3;
+  --line:#E7E7EE;
+  --radius:28px;
+  --shadow-s:0 6px 20px rgba(46,46,56,.06);
+  --shadow-m:0 18px 50px rgba(46,46,56,.09);
+  --shadow-l:0 40px 90px rgba(46,46,56,.13);
+  --font:'Manrope',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);
+  font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+a{color:inherit;text-decoration:none}
+
+/* ============ PROGRESS BAR ============ */
+#progressWrap{position:fixed;top:0;left:0;right:0;height:5px;z-index:120;background:rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+#progressBar{height:100%;width:0;background:linear-gradient(90deg,var(--coral),var(--yellow));border-radius:0 4px 4px 0;transition:width .12s linear;box-shadow:0 0 14px rgba(244,130,127,.6)}
+#progressLabel{position:fixed;top:12px;right:14px;z-index:121;background:var(--white);border-radius:999px;padding:7px 14px;font-size:12px;font-weight:700;letter-spacing:.06em;box-shadow:var(--shadow-s);display:flex;align-items:center;gap:8px;transition:opacity .3s,transform .3s}
+#progressLabel .dot{width:8px;height:8px;border-radius:50%;background:var(--coral);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.45}}
+
+/* ============ NAV ============ */
+nav{position:fixed;top:22px;left:50%;transform:translateX(-50%);z-index:110;background:rgba(255,255,255,.82);backdrop-filter:blur(16px);border-radius:999px;padding:8px;box-shadow:var(--shadow-m);display:none;gap:4px}
+nav a{font-size:13px;font-weight:600;padding:9px 16px;border-radius:999px;color:var(--ink-mid);transition:.25s}
+nav a:hover{background:var(--pink-bg);color:var(--coral-strong)}
+nav a.active{background:var(--ink);color:#fff}
+@media(min-width:1080px){nav{display:flex}}
+
+/* ============ LAYOUT ============ */
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+section{position:relative;padding:64px 0}
+@media(min-width:768px){section{padding:96px 0}}
+
+.eyebrow{font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--ink-soft);font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(30px,7.4vw,62px);line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:0 0 20px}
+h1 .light{font-weight:300;color:var(--ink-soft);display:block}
+h2{font-size:clamp(24px,4.6vw,40px);line-height:1.18;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}
+h2 .thin{font-weight:300;color:var(--ink-soft)}
+h2 .coral{color:var(--coral)}
+h3{font-size:clamp(18px,2.6vw,22px);font-weight:800;margin:0 0 8px;letter-spacing:-.01em}
+.lead{font-size:clamp(15px,2vw,18px);color:var(--ink-mid);max-width:640px}
+.center{text-align:center}
+.center .lead{margin-left:auto;margin-right:auto}
+
+/* blobs */
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.62;pointer-events:none;z-index:0}
+.b1{width:420px;height:420px;background:var(--pink);top:-120px;right:-140px}
+.b2{width:340px;height:340px;background:#FFE9CF;bottom:-100px;left:-120px}
+.b3{width:300px;height:300px;background:#E4E6FB;top:40%;left:-140px}
+.wrap,section>.wrap{position:relative;z-index:2}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 34px;border-radius:999px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;transition:.3s cubic-bezier(.2,.8,.3,1);position:relative;overflow:hidden}
+.btn-y{background:linear-gradient(135deg,var(--yellow),var(--yellow-deep));color:#3A2B06;box-shadow:0 14px 34px rgba(245,163,20,.36)}
+.btn-y:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(245,163,20,.46)}
+.btn-d{background:var(--ink);color:#fff;box-shadow:var(--shadow-m)}
+.btn-d:hover{transform:translateY(-3px)}
+.btn-g{background:var(--white);color:var(--ink);box-shadow:var(--shadow-s)}
+.btn-g:hover{transform:translateY(-3px);box-shadow:var(--shadow-m)}
+.link-u{color:var(--coral);font-size:13px;font-weight:600;border-bottom:1px dashed var(--coral);padding-bottom:1px}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:14px;font-size:13px;font-weight:600}
+.chip-p{background:var(--pink-bg);color:var(--coral-strong)}
+.chip-d{background:var(--ink);color:#fff}
+.chip b{font-weight:800}
+
+/* cards */
+.card{background:var(--white);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-s);transition:.4s cubic-bezier(.2,.8,.3,1)}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-m)}
+.grid{display:grid;gap:18px}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.g4{grid-template-columns:repeat(2,1fr)}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(38px);transition:opacity .9s cubic-bezier(.2,.8,.3,1),transform .9s cubic-bezier(.2,.8,.3,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.09s}.rv.d2{transition-delay:.18s}.rv.d3{transition-delay:.27s}
+.rv.d4{transition-delay:.36s}.rv.d5{transition-delay:.45s}.rv.d6{transition-delay:.54s}
+.rv-l{opacity:0;transform:translateX(-40px);transition:.9s cubic-bezier(.2,.8,.3,1)}
+.rv-l.in{opacity:1;transform:none}
+.rv-s{opacity:0;transform:scale(.9);transition:.8s cubic-bezier(.2,.9,.3,1.2)}
+.rv-s.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv,.rv-l,.rv-s{opacity:1!important;transform:none!important}*{animation:none!important}}
+
+/* ============ HERO ============ */
+#hero{padding-top:96px;overflow:hidden}
+.hero-grid{display:grid;gap:44px;align-items:center}
+@media(min-width:980px){.hero-grid{grid-template-columns:1.05fr .95fr;gap:40px}}
+.hero-art{position:relative;display:flex;justify-content:center;align-items:center;min-height:380px}
+.hero-circle{position:absolute;width:min(460px,86vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(160deg,var(--pink),#FFEDEF);z-index:0}
+.phone{position:relative;z-index:3;width:min(268px,64vw);background:#1E1E24;border-radius:40px;padding:9px;box-shadow:0 40px 80px rgba(46,46,56,.28);animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1.4deg)}50%{transform:translateY(-18px) rotate(1.2deg)}}
+.phone-scr{background:linear-gradient(170deg,#fff,#FBF3F4);border-radius:33px;padding:18px 16px 22px;overflow:hidden}
+.phone-top{display:flex;justify-content:space-between;font-size:9px;color:var(--ink-soft);font-weight:700;margin-bottom:14px}
+.phone-brand{font-size:13px;font-weight:800;line-height:1.05}
+.phone-brand span{color:var(--coral)}
+.phone-row{display:flex;gap:12px;margin-bottom:16px}
+.phone-row div{font-size:8px;color:var(--ink-soft);letter-spacing:.1em;text-transform:uppercase}
+.phone-row div b{display:block;font-size:10px;color:var(--ink);letter-spacing:.02em;margin-top:2px}
+.phone-h{font-size:19px;font-weight:800;line-height:1.16;margin:10px 0}
+.phone-h em{font-style:normal;font-weight:300;color:var(--ink-soft)}
+.phone-tr{font-size:11px;color:var(--ink-mid);margin-bottom:14px}
+.phone-cta{background:linear-gradient(135deg,var(--yellow),var(--yellow-deep));border-radius:999px;text-align:center;padding:11px;font-size:9px;font-weight:800;letter-spacing:.14em;color:#3A2B06}
+.float-badge{position:absolute;z-index:4;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:var(--shadow-m);font-size:12px;font-weight:700;display:flex;align-items:center;gap:9px}
+.fb1{top:8%;left:0;animation:floaty 6s ease-in-out infinite .4s}
+.fb2{bottom:12%;right:0;animation:floaty 6.6s ease-in-out infinite 1.1s}
+.fb-ico{width:30px;height:30px;border-radius:10px;background:var(--pink-bg);display:grid;place-items:center;font-size:14px}
+
+/* ============ STORY ============ */
+.story{background:var(--white);border-radius:var(--radius);padding:30px 24px;box-shadow:var(--shadow-s);position:relative;overflow:hidden}
+@media(min-width:768px){.story{padding:44px 48px}}
+.story:before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,var(--coral),var(--yellow))}
+.story p{margin:0 0 12px;font-size:clamp(15px,2vw,17.5px);line-height:1.72}
+.story p:last-child{margin-bottom:0}
+.story .beat{font-weight:800}
+.story .quiet{color:var(--ink-soft)}
+.story .tr{color:var(--coral-strong);font-weight:700}
+
+/* ============ TTS ============ */
+.tts{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--pink-bg);color:var(--coral-strong);flex:0 0 auto;transition:.25s}
+.tts:hover{background:var(--coral);color:#fff;transform:scale(1.12)}
+.tts.playing{background:var(--coral);color:#fff;animation:pulse 1.2s infinite}
+.tts svg{width:14px;height:14px}
+.tts-bar{position:fixed;bottom:16px;left:50%;transform:translateX(-50%) translateY(140%);z-index:130;background:var(--ink);color:#fff;border-radius:999px;padding:9px 10px 9px 20px;display:flex;align-items:center;gap:12px;box-shadow:var(--shadow-l);transition:transform .45s cubic-bezier(.2,.8,.3,1);max-width:calc(100vw - 24px)}
+.tts-bar.show{transform:translateX(-50%) translateY(0)}
+.tts-bar span{font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:44vw}
+.tts-bar button{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;transition:.2s}
+.tts-bar button:hover{background:var(--coral)}
+.tts-bar svg{width:14px;height:14px}
+
+/* ============ EXAMPLES ============ */
+.ex{display:flex;align-items:flex-start;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.ex:last-child{border-bottom:none}
+.ex-body{flex:1;min-width:0}
+.ex-tr{font-size:clamp(15px,2.2vw,18px);font-weight:700;letter-spacing:-.01em}
+.ex-tr mark{background:linear-gradient(180deg,transparent 58%,var(--pink-deep) 58%);color:inherit;padding:0 2px}
+.ex-ru{font-size:14px;color:var(--ink-soft);margin-top:3px}
+
+/* ============ TABLE ============ */
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:20px;box-shadow:var(--shadow-s);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14.5px}
+th,td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--pink-bg);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--coral-strong)}
+tr:last-child td{border-bottom:none}
+td b{font-weight:800}
+td.tr-cell{font-weight:700}
+
+/* ============ STEPPER (mobile-first) ============ */
+.stepper{position:relative;display:flex;flex-direction:column;gap:0}
+.stepper:before{content:'';position:absolute;left:23px;top:26px;bottom:26px;width:3px;background:linear-gradient(180deg,var(--coral),var(--yellow));border-radius:3px;opacity:.28}
+.step{position:relative;display:flex;gap:18px;padding:0 0 26px;cursor:pointer}
+.step:last-child{padding-bottom:0}
+.step-num{flex:0 0 48px;height:48px;border-radius:16px;background:#fff;box-shadow:var(--shadow-s);display:grid;place-items:center;font-weight:800;font-size:17px;color:var(--ink-soft);z-index:2;transition:.4s cubic-bezier(.2,.8,.3,1)}
+.step.on .step-num{background:linear-gradient(135deg,var(--coral),var(--coral-strong));color:#fff;transform:scale(1.08);box-shadow:0 12px 28px rgba(236,107,104,.4)}
+.step.done .step-num{background:var(--ink);color:#fff}
+.step-card{flex:1;background:#fff;border-radius:22px;padding:18px 20px;box-shadow:var(--shadow-s);transition:.4s cubic-bezier(.2,.8,.3,1);min-width:0}
+.step.on .step-card{box-shadow:var(--shadow-m);transform:translateY(-3px)}
+.step-t{font-weight:800;font-size:16px;margin-bottom:4px}
+.step-d{font-size:14px;color:var(--ink-mid)}
+.step-code{margin-top:12px;background:var(--pink-bg);border-radius:14px;padding:12px 14px;font-size:15px;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.step-code .arw{color:var(--coral);font-weight:800}
+.step-code .cut{text-decoration:line-through;color:var(--ink-soft);font-weight:500}
+@media(min-width:1000px){
+  .stepper{flex-direction:row;gap:14px}
+  .stepper:before{left:26px;right:26px;top:23px;bottom:auto;width:auto;height:3px}
+  .step{flex-direction:column;padding:0;flex:1}
+  .step-card{width:100%}
+}
+
+/* ============ TRAINER ============ */
+.trainer{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-m);overflow:hidden}
+.tr-head{background:linear-gradient(135deg,#FFF3F4,#FDECEE);padding:22px 24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.tr-meta{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-strong)}
+.tr-score{display:flex;gap:8px;font-size:12px;font-weight:700}
+.tr-score span{background:#fff;border-radius:999px;padding:6px 14px;box-shadow:var(--shadow-s)}
+.tr-dots{display:flex;gap:6px;flex-wrap:wrap;padding:0 24px;margin-top:18px}
+.tr-dots i{max-width:26px;height:5px;border-radius:3px;background:var(--line);transition:.4s;flex:1}
+.tr-dots i.ok{background:#4CC38A}
+.tr-dots i.no{background:var(--coral)}
+.tr-dots i.cur{background:var(--ink)}
+.tr-body{padding:24px}
+.q-type{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:10px}
+.q-text{font-size:clamp(17px,3vw,23px);font-weight:800;line-height:1.35;margin-bottom:6px;letter-spacing:-.01em}
+.q-hint{font-size:14px;color:var(--ink-soft);margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:#FAFAFD;border:2px solid transparent;border-radius:16px;padding:15px 18px;font-size:15.5px;font-weight:600;transition:.25s;display:flex;align-items:center;gap:12px}
+.opt:hover:not(.locked){border-color:var(--pink-deep);transform:translateX(4px)}
+.opt .k{width:26px;height:26px;border-radius:8px;background:#fff;box-shadow:var(--shadow-s);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--ink-soft);flex:0 0 auto}
+.opt.right{border-color:#4CC38A;background:#EFFBF4}
+.opt.right .k{background:#4CC38A;color:#fff}
+.opt.wrong{border-color:var(--coral);background:#FEF1F1}
+.opt.wrong .k{background:var(--coral);color:#fff}
+.opt.locked{cursor:default}
+.build{display:flex;flex-wrap:wrap;gap:8px;min-height:56px;background:#FAFAFD;border:2px dashed var(--line);border-radius:16px;padding:12px;margin-bottom:12px;align-content:flex-start}
+.bank{display:flex;flex-wrap:wrap;gap:8px}
+.tok{background:#fff;box-shadow:var(--shadow-s);border-radius:12px;padding:10px 14px;font-size:15px;font-weight:700;transition:.22s}
+.tok:hover{transform:translateY(-3px);background:var(--pink-bg);color:var(--coral-strong)}
+.tok.in-slot{background:var(--ink);color:#fff}
+.fill-in{width:100%;background:#FAFAFD;border:2px solid var(--line);border-radius:16px;padding:15px 18px;font-size:16px;font-weight:700;font-family:inherit;transition:.25s;color:var(--ink)}
+.fill-in:focus{outline:none;border-color:var(--coral);background:#fff}
+.fill-in.right{border-color:#4CC38A;background:#EFFBF4}
+.fill-in.wrong{border-color:var(--coral);background:#FEF1F1}
+.fb{margin-top:16px;border-radius:16px;padding:15px 18px;font-size:14.5px;line-height:1.6;display:none}
+.fb.show{display:block;animation:slideUp .45s cubic-bezier(.2,.8,.3,1)}
+@keyframes slideUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fb.good{background:#EFFBF4;color:#1E7A50}
+.fb.bad{background:#FEF1F1;color:#B23B38}
+.fb b{font-weight:800}
+.tr-foot{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:0 24px 24px}
+.tr-final{text-align:center;padding:40px 24px}
+.tr-final .big{font-size:52px;font-weight:800;letter-spacing:-.03em}
+.tr-final .big span{color:var(--coral)}
+
+/* ============ VIDEO ============ */
+.vid{background:#fff;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-s);transition:.4s cubic-bezier(.2,.8,.3,1);display:flex;flex-direction:column}
+.vid:hover{transform:translateY(-7px);box-shadow:var(--shadow-l)}
+.vid-thumb{position:relative;display:block;aspect-ratio:16/9;background:linear-gradient(135deg,var(--pink-bg),#EDEDF5);overflow:hidden}
+.vid-thumb img{width:100%;height:100%;object-fit:cover;transition:.7s cubic-bezier(.2,.8,.3,1)}
+.vid:hover .vid-thumb img{transform:scale(1.07)}
+.vid-play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(30,30,36,.16);transition:.35s}
+.vid:hover .vid-play{background:rgba(30,30,36,.3)}
+.vid-play i{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.94);display:grid;place-items:center;box-shadow:var(--shadow-m);transition:.35s}
+.vid:hover .vid-play i{transform:scale(1.14);background:var(--coral)}
+.vid-play svg{width:20px;height:20px;fill:var(--coral);margin-left:3px;transition:.35s}
+.vid:hover .vid-play svg{fill:#fff}
+.vid-len{position:absolute;right:10px;bottom:10px;background:rgba(20,20,26,.86);color:#fff;font-size:11px;font-weight:700;padding:4px 9px;border-radius:7px}
+.vid-lang{position:absolute;left:10px;top:10px;background:#fff;font-size:10px;font-weight:800;letter-spacing:.1em;padding:5px 10px;border-radius:7px;color:var(--coral-strong)}
+.vid-b{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.vid-ch{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.vid-t{font-weight:800;font-size:15.5px;line-height:1.33;letter-spacing:-.01em;margin-bottom:8px}
+.vid-note{font-size:13.5px;color:var(--ink-mid);flex:1}
+.vid-task{margin-top:14px;background:var(--pink-bg);border-radius:14px;padding:14px}
+.vid-task .lbl{font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-strong);margin-bottom:6px}
+.vid-task .qq{font-size:14px;font-weight:700;line-height:1.45}
+.ans-btn{margin-top:10px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--coral-strong);display:inline-flex;align-items:center;gap:6px}
+.ans-btn .ch{transition:.3s;display:inline-block}
+.ans-btn.open .ch{transform:rotate(180deg)}
+.ans{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.2,.8,.3,1)}
+.ans-in{padding-top:10px;font-size:13.5px;line-height:1.6;color:var(--ink-mid);border-top:1px dashed var(--pink-deep);margin-top:10px}
+.ans-in b{color:var(--ink)}
+
+/* ============ TRACKER ============ */
+.tracker{background:linear-gradient(150deg,#2E2E38,#3D3D4C);color:#fff;border-radius:var(--radius);padding:30px 24px;box-shadow:var(--shadow-l);position:relative;overflow:hidden}
+@media(min-width:768px){.tracker{padding:44px 48px}}
+.tracker:after{content:'';position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(244,130,127,.44),transparent 70%);top:-120px;right:-90px}
+.tracker h2{color:#fff}
+.tracker .thin{color:rgba(255,255,255,.44)}
+.tk-ring{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:26px 0;position:relative;z-index:2}
+.ring{position:relative;width:104px;height:104px;flex:0 0 auto}
+.ring svg{transform:rotate(-90deg)}
+.ring .bgc{stroke:rgba(255,255,255,.14)}
+.ring .fgc{stroke:#F4827F;stroke-linecap:round;transition:stroke-dashoffset 1s cubic-bezier(.2,.8,.3,1)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:23px;font-weight:800}
+.tk-list{display:grid;gap:10px;flex:1;min-width:230px}
+.tk-item{display:flex;align-items:center;gap:12px;font-size:14.5px;font-weight:600;color:rgba(255,255,255,.62);transition:.35s}
+.tk-item .bx{width:24px;height:24px;border-radius:8px;border:2px solid rgba(255,255,255,.24);display:grid;place-items:center;flex:0 0 auto;transition:.35s;font-size:12px}
+.tk-item.done{color:#fff}
+.tk-item.done .bx{background:#4CC38A;border-color:#4CC38A}
+.tk-reset{font-size:12px;color:rgba(255,255,255,.44);border-bottom:1px dashed rgba(255,255,255,.3);padding-bottom:1px;position:relative;z-index:2}
+
+/* ============ BUILDER ============ */
+.builder{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-m);overflow:hidden;margin-top:26px}
+.bd-head{background:linear-gradient(135deg,#FFF3F4,#FDECEE);padding:22px 24px}
+.bd-title{font-weight:800;font-size:18px;margin-bottom:4px}
+.bd-sub{font-size:13.5px;color:var(--ink-mid)}
+.bd-ctrl{padding:20px 24px;display:grid;gap:16px;border-bottom:1px solid var(--line)}
+.bd-lbl{font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:9px}
+.vchips{display:flex;flex-wrap:wrap;gap:8px}
+.vchip{background:#FAFAFD;border:2px solid transparent;border-radius:13px;padding:9px 14px;font-size:14.5px;font-weight:700;transition:.25s}
+.vchip small{display:block;font-size:11px;font-weight:600;color:var(--ink-soft);margin-top:1px}
+.vchip:hover{border-color:var(--pink-deep);transform:translateY(-2px)}
+.vchip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.vchip.on small{color:rgba(255,255,255,.55)}
+.toggle{display:inline-flex;background:#F2F2F7;border-radius:999px;padding:4px;gap:3px}
+.toggle button{padding:9px 18px;border-radius:999px;font-size:13px;font-weight:700;color:var(--ink-soft);transition:.25s;white-space:nowrap}
+.toggle button.on{background:#fff;color:var(--ink);box-shadow:var(--shadow-s)}
+.bd-stage{padding:22px 24px}
+.bd-track{display:grid;gap:10px}
+.bstep{display:flex;gap:14px;align-items:flex-start;opacity:.32;transform:translateY(8px);transition:.5s cubic-bezier(.2,.8,.3,1);position:relative}
+.bstep.live{opacity:1;transform:none}
+.bstep.pass{opacity:.85;transform:none}
+.bstep-n{flex:0 0 34px;height:34px;border-radius:11px;background:#F2F2F7;display:grid;place-items:center;font-size:13px;font-weight:800;color:var(--ink-soft);transition:.45s}
+.bstep.live .bstep-n{background:linear-gradient(135deg,var(--coral),var(--coral-strong));color:#fff;transform:scale(1.12);box-shadow:0 8px 20px rgba(236,107,104,.4)}
+.bstep.pass .bstep-n{background:#4CC38A;color:#fff}
+.bstep-c{flex:1;min-width:0;background:#FAFAFD;border-radius:15px;padding:11px 15px;transition:.45s}
+.bstep.live .bstep-c{background:var(--pink-bg);box-shadow:var(--shadow-s)}
+.bstep-t{font-size:12.5px;font-weight:700;color:var(--ink-mid);margin-bottom:3px}
+.bstep-v{font-size:16px;font-weight:800;letter-spacing:-.01em;word-break:break-word}
+.bstep-v .hi{color:var(--coral-strong)}
+.bstep-v .dim{color:var(--ink-soft);font-weight:500;text-decoration:line-through}
+.bstep-v .add{background:linear-gradient(180deg,transparent 56%,var(--pink-deep) 56%);padding:0 2px}
+.bd-out{margin:20px 24px 24px;background:linear-gradient(150deg,#2E2E38,#3D3D4C);border-radius:22px;padding:22px;color:#fff;position:relative;overflow:hidden}
+.bd-out:after{content:'';position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(244,130,127,.4),transparent 70%);top:-90px;right:-60px}
+.bd-out .lbl{font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:8px;position:relative;z-index:2}
+.bd-tr{font-size:clamp(17px,3.2vw,25px);font-weight:800;line-height:1.3;letter-spacing:-.01em;position:relative;z-index:2}
+.bd-tr .g{color:#FFB629}
+.bd-ru{font-size:14.5px;color:rgba(255,255,255,.62);margin-top:8px;position:relative;z-index:2}
+.bd-acts{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px;position:relative;z-index:2}
+.bd-acts button{background:rgba(255,255,255,.13);border-radius:999px;padding:10px 18px;font-size:12.5px;font-weight:700;color:#fff;transition:.25s;display:inline-flex;align-items:center;gap:7px}
+.bd-acts button:hover{background:var(--coral)}
+.bd-warn{margin-top:12px;font-size:13px;background:rgba(255,182,41,.16);color:#FFD48A;border-radius:12px;padding:10px 14px;position:relative;z-index:2;display:none}
+.bd-warn.show{display:block}
+@media(min-width:900px){.bd-ctrl{grid-template-columns:1fr auto;align-items:start}.bd-track{grid-template-columns:1fr 1fr;gap:10px 18px}}
+
+/* ============ VOICE STATUS ============ */
+.tts-ru{background:#EDEFF9!important;color:#5A6070!important}
+.tts-ru:hover{background:var(--ink)!important;color:#fff!important}
+.tts-ru.playing{background:var(--ink)!important;color:#fff!important}
+.tts-lang{font-size:9px;font-weight:800;letter-spacing:.06em}
+.vstat{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:18px}
+.vpill{display:inline-flex;align-items:center;gap:7px;background:#fff;border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:700;box-shadow:var(--shadow-s)}
+.vpill .d{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.vpill.ok .d{background:#4CC38A}
+.vpill.no .d{background:var(--coral)}
+
+/* ============ MISC ============ */
+.warn{background:#fff;border-radius:22px;padding:22px;box-shadow:var(--shadow-s);border-left:5px solid var(--coral)}
+.warn .bad{color:var(--coral-strong);font-weight:700;text-decoration:line-through}
+.warn .good{color:#1E7A50;font-weight:800}
+.pill-note{display:inline-flex;gap:8px;align-items:center;background:var(--ink);color:#fff;border-radius:999px;padding:9px 18px;font-size:12.5px;font-weight:700}
+footer{background:#fff;padding:44px 0;text-align:center;color:var(--ink-soft);font-size:13.5px}
+footer b{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<div id="progressWrap"><div id="progressBar"></div></div>
+<div id="progressLabel"><span class="dot"></span><span id="progressPct">0%</span></div>
+
+<nav id="nav">
+  <a href="#hero">Старт</a>
+  <a href="#rules">Правило</a>
+  <a href="#steps">Схема</a>
+  <a href="#examples">Примеры</a>
+  <a href="#diff">Разница</a>
+  <a href="#errors">Ошибки</a>
+  <a href="#trainer">Тренажёр</a>
+  <a href="#video">Видео</a>
+</nav>
+
+<div class="tts-bar" id="ttsBar">
+  <span id="ttsNow">Читаю…</span>
+  <button id="ttsStop" aria-label="Остановить озвучку"><svg viewBox="0 0 24 24" fill="#fff"><rect x="6" y="6" width="12" height="12" rx="2"/></svg></button>
+</div>
+
+<!-- ================= HERO ================= -->
+<section id="hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow rv">Грамматика турецкого · уровень A2</div>
+        <h1 class="rv d1">Придаточные цели<span class="light">«-mak için» и «-mak amacıyla»</span></h1>
+        <p class="lead rv d2">Одна конструкция, которая отвечает на вопрос «зачем». Разбор, схема из пяти шагов, озвучка, тренажёр и видео с упражнениями.</p>
+        <div class="chips rv d3">
+          <span class="chip chip-p">⏱ <b>25 минут</b> на тему</span>
+          <span class="chip chip-d">🎧 Озвучка TR+RU · 🎯 12 заданий</span>
+        </div>
+        <div class="chips rv d4">
+          <a href="#trainer" class="btn btn-y">Начать тренажёр</a>
+          <a href="#rules" class="btn btn-g">Сначала правило</a>
+        </div>
+      </div>
+      <div class="hero-art rv-s d2">
+        <div class="hero-circle"></div>
+        <div class="float-badge fb1"><span class="fb-ico">🎯</span> için = цель</div>
+        <div class="float-badge fb2"><span class="fb-ico">✅</span> одно подлежащее</div>
+        <div class="phone">
+          <div class="phone-scr">
+            <div class="phone-top"><span>8:37</span><span>▮▮▮</span></div>
+            <div class="phone-row">
+              <div class="phone-brand">Türkçe<br><span>A2</span></div>
+              <div>Тема<b>Цель</b></div>
+              <div>Форма<b>-mAk için</b></div>
+            </div>
+            <div class="phone-h">Ekmek <em>almak için</em> markete gittim</div>
+            <div class="phone-tr">Я пошёл в магазин, чтобы купить хлеб</div>
+            <div class="phone-cta">ПРИНЯТЬ УЧАСТИЕ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STORY ================= -->
+<section id="why">
+  <div class="blob b3"></div>
+  <div class="wrap">
+    <div class="story rv">
+      <p><span class="beat">У меня был вопрос.</span> Вопрос был простой. Зачем.</p>
+      <p>Стамбул. Захожу в аптеку. Мне надо сказать: я пришёл, чтобы купить лекарство.</p>
+      <p>Говорю, ben geldim. Аптекарь говорит, tamam.<br>Говорю, ilaç. Аптекарь говорит, tamam.<br>Стоим. Смотрим друг на друга.</p>
+      <p>Он ждёт цель. Цели нет. Есть два слова и надежда.</p>
+      <p class="quiet">Потом мне объяснили. Цель в турецком — это не придаточное предложение. Это одна деталь, которую вы прикручиваете к глаголу.</p>
+      <p>Деталь называется <span class="tr">için</span>.</p>
+      <p><span class="beat">İlaç almak için geldim.</span> Всё. Аптекарь понял. Лекарство я купил.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RULES ================= -->
+<section id="rules">
+  <div class="wrap">
+    <div class="eyebrow rv">Две формы</div>
+    <h2 class="rv d1">Одна мысль. <span class="thin">Два регистра.</span></h2>
+    <p class="lead rv d2">Русское «чтобы» в турецком не союз. Это инфинитив плюс послелог. Разница между формами — не в смысле, а в том, где вы находитесь: на кухне или в деловом письме.</p>
+
+    <div class="grid g2" style="margin-top:32px">
+      <div class="card rv d1">
+        <span class="chip chip-p" style="margin-bottom:14px">Повседневный</span>
+        <h3>-mak / -mek için</h3>
+        <p style="color:var(--ink-mid);font-size:15px">Так говорят все и всегда. Улица, переписка, сериалы, экзамен. Если сомневаетесь — берите это.</p>
+        <div class="ex" style="border-top:1px solid var(--line);margin-top:14px">
+          <button class="tts" data-say="Okumak için kütüphaneye gitti" aria-label="Озвучить"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.8-1-3.3-2.5-4v8c1.5-.7 2.5-2.2 2.5-4z"/></svg></button>
+          <div class="ex-body">
+            <div class="ex-tr">Okumak <mark>için</mark> kütüphaneye gitti.</div>
+            <div class="ex-ru">Он пошёл в библиотеку, чтобы почитать.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card rv d2">
+        <span class="chip chip-d" style="margin-bottom:14px">Официальный</span>
+        <h3>-mak / -mek amacıyla</h3>
+        <p style="color:var(--ink-mid);font-size:15px">Слово <b>amaç</b> — «цель». Дословно: «с целью сделать». Новости, документы, научный текст. В разговоре звучит как костюм на пляже.</p>
+        <div class="ex" style="border-top:1px solid var(--line);margin-top:14px">
+          <button class="tts" data-say="Araştırma yapmak amacıyla şehre geldi" aria-label="Озвучить"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.8-1-3.3-2.5-4v8c1.5-.7 2.5-2.2 2.5-4z"/></svg></button>
+          <div class="ex-body">
+            <div class="ex-tr">Araştırma yapmak <mark>amacıyla</mark> şehre geldi.</div>
+            <div class="ex-ru">Он приехал в город с целью провести исследование.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card rv d3" style="margin-top:18px;background:var(--ink);color:#fff">
+      <h3 style="color:#fff">Главное условие: подлежащее одно</h3>
+      <p style="color:rgba(255,255,255,.72);font-size:15px;margin:0">Обе конструкции работают, только если тот, кто действует, и тот, кто хочет результата, — один человек. <b style="color:#fff">Я иду, чтобы я купил.</b> Если люди разные — конструкция ломается, и нужна другая форма. Про неё ниже.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STEPS ================= -->
+<section id="steps">
+  <div class="blob b1" style="top:auto;bottom:-160px"></div>
+  <div class="wrap">
+    <div class="eyebrow rv">Сборка</div>
+    <h2 class="rv d1">Восемь шагов. <span class="thin">Собираем цель руками.</span></h2>
+    <p class="lead rv d2" style="margin-bottom:34px">Нажимайте на шаг — он подсветится и отметится как пройденный. На телефоне схема идёт сверху вниз, на большом экране разворачивается в линию. Ниже — живой конструктор: он прогоняет все восемь шагов на любом глаголе, который вы выберете.</p>
+
+    <div class="stepper" id="stepper">
+      <div class="step rv d1" data-step="0">
+        <div class="step-num">1</div>
+        <div class="step-card">
+          <div class="step-t">Берём глагол</div>
+          <div class="step-d">Словарная форма, ровно как в словаре.</div>
+          <div class="step-code"><b>gitmek</b> <span class="arw">·</span> идти</div>
+        </div>
+      </div>
+      <div class="step rv d2" data-step="1">
+        <div class="step-num">2</div>
+        <div class="step-card">
+          <div class="step-t">Проверяем подлежащее</div>
+          <div class="step-d">Действует и хочет результата один человек? Если нет — конструкция не подойдёт.</div>
+          <div class="step-code">ben giderim <span class="arw">=</span> <b>ben isterim</b> ✓</div>
+        </div>
+      </div>
+      <div class="step rv d3" data-step="2">
+        <div class="step-num">3</div>
+        <div class="step-card">
+          <div class="step-t">Отрезаем -mak / -mek</div>
+          <div class="step-d">Остаётся голая основа глагола.</div>
+          <div class="step-code">git<span class="cut">mek</span> <span class="arw">→</span> <b>git-</b></div>
+        </div>
+      </div>
+      <div class="step rv d4" data-step="3">
+        <div class="step-num">4</div>
+        <div class="step-card">
+          <div class="step-t">Ищем последнюю гласную</div>
+          <div class="step-d">Смотрим только на основу, не на весь глагол.</div>
+          <div class="step-code">git- <span class="arw">→</span> <b>i</b></div>
+        </div>
+      </div>
+      <div class="step rv d5" data-step="4">
+        <div class="step-num">5</div>
+        <div class="step-card">
+          <div class="step-t">Определяем ряд</div>
+          <div class="step-d">a, ı, o, u — твёрдые. e, i, ö, ü — мягкие.</div>
+          <div class="step-code">i <span class="arw">→</span> <b>мягкий ряд</b></div>
+        </div>
+      </div>
+      <div class="step rv d6" data-step="5">
+        <div class="step-num">6</div>
+        <div class="step-card">
+          <div class="step-t">Нужно ли отрицание</div>
+          <div class="step-d">Отрицание -ma- / -me- встаёт внутрь, перед инфинитивом.</div>
+          <div class="step-code">git + <b>me</b> + mek <span class="arw">→</span> gitmemek</div>
+        </div>
+      </div>
+      <div class="step rv d1" data-step="6">
+        <div class="step-num">7</div>
+        <div class="step-card">
+          <div class="step-t">Ставим послелог</div>
+          <div class="step-d">Отдельным словом. Разговор — için, документ — amacıyla.</div>
+          <div class="step-code"><b>gitmek için</b> <span class="arw">/</span> gitmek amacıyla</div>
+        </div>
+      </div>
+      <div class="step rv d2" data-step="7">
+        <div class="step-num">8</div>
+        <div class="step-card">
+          <div class="step-t">Собираем предложение</div>
+          <div class="step-d">Цель впереди, сказуемое — в самом конце.</div>
+          <div class="step-code"><b>Markete gitmek için</b> evden çıktım.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="builder rv d2" id="builder">
+      <div class="bd-head">
+        <div class="bd-title">🧪 Живая сборка</div>
+        <div class="bd-sub">Выберите глагол, знак и регистр — конструкция соберётся по всем восьми шагам прямо на экране.</div>
+      </div>
+      <div class="bd-ctrl">
+        <div>
+          <div class="bd-lbl">Глагол</div>
+          <div class="vchips" id="bdVerbs"></div>
+        </div>
+        <div style="display:grid;gap:14px">
+          <div>
+            <div class="bd-lbl">Знак</div>
+            <div class="toggle" id="bdPol">
+              <button data-v="pos" class="on">Утверждение</button>
+              <button data-v="neg">Отрицание</button>
+            </div>
+          </div>
+          <div>
+            <div class="bd-lbl">Регистр</div>
+            <div class="toggle" id="bdReg">
+              <button data-v="icin" class="on">için</button>
+              <button data-v="amac">amacıyla</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bd-stage">
+        <div class="bd-track" id="bdTrack"></div>
+      </div>
+      <div class="bd-out">
+        <div class="lbl">Готовое предложение</div>
+        <div class="bd-tr" id="bdTr">—</div>
+        <div class="bd-ru" id="bdRu">—</div>
+        <div class="bd-warn" id="bdWarn"></div>
+        <div class="bd-acts">
+          <button id="bdSayTr">🔊 <span class="tts-lang">TR</span> Türkçe</button>
+          <button id="bdSayRu">🔊 <span class="tts-lang">RU</span> Русский</button>
+          <button id="bdReplay">↻ Проиграть сборку</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card rv d2" style="margin-top:26px">
+      <h3>Гармония в одной таблице</h3>
+      <div class="tbl-scroll" style="margin-top:14px;box-shadow:none">
+        <table>
+          <tr><th>Последняя гласная основы</th><th>Аффикс</th><th>Пример</th><th>Перевод</th></tr>
+          <tr><td><b>a, ı, o, u</b></td><td class="tr-cell">-mak için</td><td class="tr-cell">almak için</td><td>чтобы взять</td></tr>
+          <tr><td><b>a, ı, o, u</b></td><td class="tr-cell">-mak için</td><td class="tr-cell">okumak için</td><td>чтобы читать</td></tr>
+          <tr><td><b>e, i, ö, ü</b></td><td class="tr-cell">-mek için</td><td class="tr-cell">gelmek için</td><td>чтобы прийти</td></tr>
+          <tr><td><b>e, i, ö, ü</b></td><td class="tr-cell">-mek için</td><td class="tr-cell">görmek için</td><td>чтобы увидеть</td></tr>
+        </table>
+      </div>
+      <p style="font-size:14px;color:var(--ink-soft);margin:14px 0 0">У <b>amacıyla</b> вариантов нет. Форма одна, всегда. Это редкий случай, когда турецкий вас пожалел.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXAMPLES ================= -->
+<section id="examples">
+  <div class="wrap">
+    <div class="eyebrow rv">Живые примеры</div>
+    <h2 class="rv d1">Слушаем. <span class="thin">Повторяем вслух.</span></h2>
+    <p class="lead rv d2" style="margin-bottom:26px">Нажмите на динамик — фраза прозвучит по-турецки. Если браузер не нашёл турецкий голос, он прочитает ближайшим доступным: смысл тренировки — ритм и порядок слов.</p>
+
+    <div class="grid g2">
+      <div class="card rv d1">
+        <span class="chip chip-p" style="margin-bottom:10px">Разговорные · için</span>
+        <div class="ex-list" data-ex="daily"></div>
+      </div>
+      <div class="card rv d2">
+        <span class="chip chip-d" style="margin-bottom:10px">Деловые · amacıyla</span>
+        <div class="ex-list" data-ex="formal"></div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:28px" class="rv d3">
+      <button class="btn btn-d" id="readAll">🎧 Прочитать все примеры подряд</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIFF ================= -->
+<section id="diff">
+  <div class="blob b2" style="bottom:auto;top:-120px"></div>
+  <div class="wrap">
+    <div class="eyebrow rv">Разница</div>
+    <h2 class="rv d1">Что выбрать. <span class="thin">Таблица без воды.</span></h2>
+    <div class="tbl-scroll rv d2" style="margin-top:26px">
+      <table>
+        <tr><th>Параметр</th><th>-mak için</th><th>-mak amacıyla</th></tr>
+        <tr><td>Регистр</td><td>Нейтральный, любой</td><td>Официальный, книжный</td></tr>
+        <tr><td>Где встречается</td><td>Речь, чаты, сериалы, учебники</td><td>Новости, договоры, статьи, отчёты</td></tr>
+        <tr><td>Частотность</td><td><b>Очень высокая</b></td><td>Низкая</td></tr>
+        <tr><td>С отрицанием</td><td>Свободно: <span class="tr-cell">geç kalmamak için</span></td><td>Почти не используется</td></tr>
+        <tr><td>Подлежащее</td><td colspan="2"><b>Одно и то же в обеих частях</b></td></tr>
+        <tr><td>С существительным</td><td class="tr-cell">okul için</td><td class="tr-cell">eğitim amacıyla</td></tr>
+      </table>
+    </div>
+
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card rv d1">
+        <h3>Если цель — предмет, а не действие</h3>
+        <p style="color:var(--ink-mid);font-size:15px">Инфинитив не нужен. Существительное просто ставим перед послелогом или в направительный падеж <b>-a / -e</b>.</p>
+        <div class="ex" style="padding-top:8px">
+          <button class="tts" data-say="Bu kitap okul için" aria-label="Озвучить"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.8-1-3.3-2.5-4v8c1.5-.7 2.5-2.2 2.5-4z"/></svg></button>
+          <div class="ex-body"><div class="ex-tr">Bu kitap <mark>okul için</mark>.</div><div class="ex-ru">Эта книга — для школы.</div></div>
+        </div>
+        <div class="ex">
+          <button class="tts" data-say="Eğitim amacıyla yurt dışına gitti" aria-label="Озвучить"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.8-1-3.3-2.5-4v8c1.5-.7 2.5-2.2 2.5-4z"/></svg></button>
+          <div class="ex-body"><div class="ex-tr"><mark>Eğitim amacıyla</mark> yurt dışına gitti.</div><div class="ex-ru">Он уехал за границу в целях образования.</div></div>
+        </div>
+      </div>
+
+      <div class="card rv d2">
+        <h3>Если подлежащие разные</h3>
+        <p style="color:var(--ink-mid);font-size:15px">Тогда <b>-mak için</b> запрещён. Берём форму <b>-ma/-me + притяжательный + için</b>.</p>
+        <div class="ex" style="padding-top:8px">
+          <button class="tts" data-say="Onun gelmesi için bekliyorum" aria-label="Озвучить"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.8-1-3.3-2.5-4v8c1.5-.7 2.5-2.2 2.5-4z"/></svg></button>
+          <div class="ex-body"><div class="ex-tr">Onun <mark>gelmesi için</mark> bekliyorum.</div><div class="ex-ru">Я жду, чтобы он пришёл.</div></div>
+        </div>
+        <div class="ex">
+          <button class="tts" data-say="Çocuklar uyusun diye ışığı kapattı" aria-label="Озвучить"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.8-1-3.3-2.5-4v8c1.5-.7 2.5-2.2 2.5-4z"/></svg></button>
+          <div class="ex-body"><div class="ex-tr">Çocuklar <mark>uyusun diye</mark> ışığı kapattı.</div><div class="ex-ru">Он выключил свет, чтобы дети уснули.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ERRORS ================= -->
+<section id="errors">
+  <div class="wrap">
+    <div class="eyebrow rv">Ошибки</div>
+    <h2 class="rv d1">Пять способов <span class="thin">сломать конструкцию</span></h2>
+    <div class="grid g2" style="margin-top:26px">
+      <div class="warn rv d1"><h3>1. Спрягать глагол перед için</h3><p style="font-size:15px;margin:8px 0 0"><span class="bad">Gittim için markete…</span><br><span class="good">Markete gitmek için…</span><br><span style="color:var(--ink-soft);font-size:14px">Перед için стоит только инфинитив. Никаких личных окончаний.</span></p></div>
+      <div class="warn rv d2"><h3>2. Забыть гармонию</h3><p style="font-size:15px;margin:8px 0 0"><span class="bad">gelmak için</span><br><span class="good">gelmek için</span><br><span style="color:var(--ink-soft);font-size:14px">Основа gel- мягкая, значит -mek. Всегда.</span></p></div>
+      <div class="warn rv d3"><h3>3. Приклеить послелог</h3><p style="font-size:15px;margin:8px 0 0"><span class="bad">almakiçin</span><br><span class="good">almak için</span><br><span style="color:var(--ink-soft);font-size:14px">İçin — отдельное слово. Пробел обязателен.</span></p></div>
+      <div class="warn rv d4"><h3>4. Разные подлежащие</h3><p style="font-size:15px;margin:8px 0 0"><span class="bad">O gelmek için bekliyorum.</span><br><span class="good">Onun gelmesi için bekliyorum.</span><br><span style="color:var(--ink-soft);font-size:14px">Жду я, приходит он. Значит -ması için.</span></p></div>
+      <div class="warn rv d5"><h3>5. Отрицание через amacıyla</h3><p style="font-size:15px;margin:8px 0 0"><span class="bad">Geç kalmamak amacıyla…</span><br><span class="good">Geç kalmamak için…</span><br><span style="color:var(--ink-soft);font-size:14px">Отрицательная цель живёт только с için.</span></p></div>
+      <div class="warn rv d6"><h3>6. Инфинитив там, где нужен предмет</h3><p style="font-size:15px;margin:8px 0 0"><span class="bad">Okul olmak için aldım.</span><br><span class="good">Okul için aldım.</span><br><span style="color:var(--ink-soft);font-size:14px">Цель — вещь, а не действие. Инфинитив лишний.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRAINER ================= -->
+<section id="trainer">
+  <div class="blob b3"></div>
+  <div class="wrap">
+    <div class="eyebrow rv">Тренажёр</div>
+    <h2 class="rv d1">12 заданий. <span class="thin">Три типа. Ответы сразу.</span></h2>
+    <p class="lead rv d2" style="margin-bottom:28px">Выбор варианта, сборка предложения из слов и ввод формы руками. Прогресс сохраняется в браузере — можно закрыть вкладку и вернуться.</p>
+
+    <div class="trainer rv d3">
+      <div class="tr-head">
+        <div class="tr-meta" id="trStage">Задание 1 из 12</div>
+        <div class="tr-score">
+          <span>✅ <b id="trOk">0</b></span>
+          <span>❌ <b id="trNo">0</b></span>
+          <span>🔥 <b id="trStreak">0</b></span>
+        </div>
+      </div>
+      <div class="tr-dots" id="trDots"></div>
+      <div class="tr-body" id="trBody"></div>
+      <div class="tr-foot">
+        <button class="btn btn-g" id="trPrev">← Назад</button>
+        <button class="btn btn-y" id="trNext">Дальше →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIDEO ================= -->
+<section id="video">
+  <div class="wrap">
+    <div class="eyebrow rv">Видео</div>
+    <h2 class="rv d1">Девять разборов. <span class="thin">К каждому — задание и ответ.</span></h2>
+    <p class="lead rv d2" style="margin-bottom:28px">Все ссылки открываются на YouTube в новой вкладке. Смотрите, потом отвечайте на вопрос под роликом и раскрывайте ответ.</p>
+
+    <div class="grid g3">
+
+      <div class="vid rv d1">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=UKxr-8SepPo" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/UKxr-8SepPo/hqdefault.jpg" alt="A2 - -mAk için / -mEk üzere">
+          <span class="vid-lang">TÜRKÇE</span><span class="vid-len">11:41</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">Yunus Emre Enstitüsü</div>
+          <div class="vid-t">A2 — -mAk için / -mEk üzere</div>
+          <div class="vid-note">Официальный государственный институт турецкого языка. Самый чистый разбор темы: правило, гармония, разница с üzere.</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Соберите фразу: «Я записался на курс, чтобы выучить турецкий».</div>
+            <button class="ans-btn">Ответ <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in"><b>Türkçe öğrenmek için kursa yazıldım.</b> Основа öğren- мягкая → -mek.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vid rv d2">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=_C-hzXO132E" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/_C-hzXO132E/hqdefault.jpg" alt="Turkish Suffix Fiil + mak için">
+          <span class="vid-lang">EN · TR</span><span class="vid-len">6:09</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">Teacher Ali Yılmaz</div>
+          <div class="vid-t">Turkish Suffix / Fiil + mak için, -mek için</div>
+          <div class="vid-note">Шесть минут и десяток примеров. Идеально как первый заход в тему, если хочется просто увидеть модель.</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Почему нельзя сказать «yüzmak için»?</div>
+            <button class="ans-btn">Ответ <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in">Основа <b>yüz-</b> содержит ü — мягкая гласная. Правильно: <b>yüzmek için</b>.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vid rv d3">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=-fAZLcWIwB8" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/-fAZLcWIwB8/hqdefault.jpg" alt="Learn Turkish Lesson 50">
+          <span class="vid-lang">ENGLISH</span><span class="vid-len">8:20</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">Learn Turkish Via</div>
+          <div class="vid-t">Lesson 50 — Some Useful Suffixes (-mak için, -mak üzere)</div>
+          <div class="vid-note">Разбор в связке с üzere: «вот-вот сделаю». Полезно, чтобы не путать две похожие конструкции.</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Переведите: «Çıkmak üzereyim».</div>
+            <button class="ans-btn">Ответ <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in">«Я вот-вот выйду». Это <b>не цель</b>, а близкое будущее — сравните с <b>çıkmak için</b> «чтобы выйти».</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vid rv d1">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=7pVNwSP_AAw" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/7pVNwSP_AAw/hqdefault.jpg" alt="Mastering Mak İçin Mak Üzere">
+          <span class="vid-lang">ENGLISH</span><span class="vid-len">9:17</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">Learn Turkish with Vee</div>
+          <div class="vid-t">Mastering the Rule «Mak İçin, Mak Üzere»</div>
+          <div class="vid-note">Много бытовых примеров и отработка порядка слов: цель — впереди, сказуемое — в конце.</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Поставьте слова правильно: gittim / almak / ekmek / markete / için.</div>
+            <button class="ans-btn">Ответ <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in"><b>Ekmek almak için markete gittim.</b> Сначала цель, потом место, глагол — последним.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vid rv d2">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=RfFkTDu5qNs" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/RfFkTDu5qNs/hqdefault.jpg" alt="mek için mak için mek üzere">
+          <span class="vid-lang">ENGLISH</span><span class="vid-len">49:03</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">Learn Turkish Professionally</div>
+          <div class="vid-t">mek için / mak için &amp; mek üzere / mak üzere</div>
+          <div class="vid-note">Почти час подробного разбора с отработкой. Берите, когда база уже есть и хочется довести до автоматизма.</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Сделайте цель отрицательной: «чтобы не забыть» (unutmak).</div>
+            <button class="ans-btn">Ответ <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in"><b>Unutmamak için.</b> Отрицание -ma- вставляется в основу, потом идёт -mak için.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vid rv d3">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=mADvDOJXT9o" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/mADvDOJXT9o/hqdefault.jpg" alt="Послелог için и его возможности">
+          <span class="vid-lang">РУССКИЙ</span><span class="vid-len">17:14</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">Elya ile Türkçe</div>
+          <div class="vid-t">Послелог için и его возможности в турецком языке</div>
+          <div class="vid-note">На русском. Все значения için сразу: цель, причина, «для кого-то», «за сколько времени».</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Где здесь цель, а где причина: «Senin için aldım» и «Almak için geldim»?</div>
+            <button class="ans-btn">Ответ <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in">«Senin için» — <b>для тебя</b> (адресат). «Almak için» — <b>чтобы купить</b> (цель). Различает их именно инфинитив перед için.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vid rv d1">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=xQCVvY-dcCc" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/xQCVvY-dcCc/hqdefault.jpg" alt="Турецкий язык. Послелог için">
+          <span class="vid-lang">РУССКИЙ</span><span class="vid-len">4:37</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">Turkishwitheva</div>
+          <div class="vid-t">Турецкий язык. Послелог için</div>
+          <div class="vid-note">Короткое повторение на русском. Хорошо заходит как разминка перед тренажёром.</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Как сказать «для меня» и «для тебя»?</div>
+            <button class="ans-btn">Ответ <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in"><b>Benim için</b> и <b>senin için</b> — с местоимениями берётся родительный падеж.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vid rv d2">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=-z-uFZt7_CM" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/-z-uFZt7_CM/hqdefault.jpg" alt="-mAk için/üzere Edatları">
+          <span class="vid-lang">TÜRKÇE</span><span class="vid-len">16:47</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">Ziya Hoca ile Türkçe</div>
+          <div class="vid-t">«-mAk için / üzere» Edatları — Turkish for Foreigners</div>
+          <div class="vid-note">Полностью на турецком, преподаватель говорит медленно. Отличная тренировка слуха, когда правило уже понятно.</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Запишите на слух любые три примера с için и подчеркните инфинитив.</div>
+            <button class="ans-btn">Подсказка <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in">Инфинитив всегда оканчивается на <b>-mak</b> или <b>-mek</b> и стоит непосредственно перед için. Всё, что после — главная часть.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vid rv d3">
+        <a class="vid-thumb" href="https://www.youtube.com/watch?v=n5R1gFXfCNo" target="_blank" rel="noopener">
+          <img loading="lazy" src="https://i.ytimg.com/vi/n5R1gFXfCNo/hqdefault.jpg" alt="26. Ders (-mAk için)">
+          <span class="vid-lang">TÜRKÇE</span><span class="vid-len">3:38</span>
+          <span class="vid-play"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></span>
+        </a>
+        <div class="vid-b">
+          <div class="vid-ch">NTürkçe — Learn Turkish Online</div>
+          <div class="vid-t">26. Ders (-mAk için)</div>
+          <div class="vid-note">Три с половиной минуты, только суть. Удобно пересмотреть перед проверкой себя.</div>
+          <div class="vid-task">
+            <div class="lbl">Задание</div>
+            <div class="qq">Назовите вслух пять своих целей на сегодня по модели «… -mak için …».</div>
+            <button class="ans-btn">Образец <span class="ch">▾</span></button>
+            <div class="ans"><div class="ans-in"><b>Dinlenmek için müzik dinliyorum.</b> — Я слушаю музыку, чтобы отдохнуть.</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRACKER ================= -->
+<section id="progress">
+  <div class="wrap">
+    <div class="tracker rv">
+      <div class="eyebrow" style="color:rgba(255,255,255,.5)">Ваш прогресс</div>
+      <h2>Что уже закрыто <span class="thin">по этой теме</span></h2>
+      <div class="tk-ring">
+        <div class="ring">
+          <svg width="104" height="104" viewBox="0 0 104 104">
+            <circle class="bgc" cx="52" cy="52" r="45" fill="none" stroke-width="9"></circle>
+            <circle class="fgc" id="ringFg" cx="52" cy="52" r="45" fill="none" stroke-width="9" stroke-dasharray="283" stroke-dashoffset="283"></circle>
+          </svg>
+          <b id="ringPct">0%</b>
+        </div>
+        <div class="tk-list" id="tkList">
+          <div class="tk-item" data-k="read"><span class="bx">✓</span> Дочитал теорию до ошибок</div>
+          <div class="tk-item" data-k="steps"><span class="bx">✓</span> Прошёл все 8 шагов схемы</div>
+          <div class="tk-item" data-k="listen"><span class="bx">✓</span> Прослушал примеры вслух</div>
+          <div class="tk-item" data-k="trainer"><span class="bx">✓</span> Закончил тренажёр</div>
+          <div class="tk-item" data-k="perfect"><span class="bx">✓</span> Набрал 10 из 12 и выше</div>
+          <div class="tk-item" data-k="video"><span class="bx">✓</span> Открыл хотя бы одно видео</div>
+        </div>
+      </div>
+      <button class="tk-reset" id="tkReset">Сбросить прогресс</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>-mak için / -mak amacıyla</b> — придаточные цели в турецком языке · уровень A2</p>
+    <p style="margin-top:6px">Озвучка работает через встроенный синтезатор речи браузера. Прогресс хранится локально, на сервер ничего не уходит.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- STATE ---------- */
+var KEY='turk-mak-icin-v1';
+var state={steps:[],trainer:{},best:0,listen:false,read:false,video:false};
+try{var raw=localStorage.getItem(KEY);if(raw)state=Object.assign(state,JSON.parse(raw));}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+
+/* ---------- REVEAL ---------- */
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+var rvAll=[].slice.call(document.querySelectorAll('.rv,.rv-l,.rv-s'));
+rvAll.forEach(function(el){io.observe(el);});
+function revealCheck(){
+  var vh=window.innerHeight||800;
+  rvAll.forEach(function(el){
+    if(el.classList.contains('in'))return;
+    var r=el.getBoundingClientRect();
+    if(r.top<vh-30&&r.bottom>0){el.classList.add('in');}
+  });
+}
+window.addEventListener('load',revealCheck);
+window.addEventListener('scroll',revealCheck,{passive:true});
+window.addEventListener('resize',revealCheck);
+setTimeout(revealCheck,120);setTimeout(revealCheck,600);setTimeout(revealCheck,1500);
+setTimeout(function(){rvAll.forEach(function(el){el.classList.add('in');});},6000);
+
+/* ---------- PROGRESS BAR + NAV ---------- */
+var bar=document.getElementById('progressBar'),pct=document.getElementById('progressPct');
+var navLinks=[].slice.call(document.querySelectorAll('#nav a'));
+var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+var errSec=document.getElementById('errors');
+function onScroll(){
+  var h=document.documentElement.scrollHeight-window.innerHeight;
+  var p=h>0?Math.min(100,Math.max(0,window.scrollY/h*100)):0;
+  bar.style.width=p+'%'; pct.textContent=Math.round(p)+'%';
+  var y=window.scrollY+140,cur=-1;
+  sections.forEach(function(s,i){ if(s&&s.offsetTop<=y)cur=i; });
+  navLinks.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+  if(!state.read&&errSec&&window.scrollY+window.innerHeight>errSec.offsetTop+120){state.read=true;save();paintTracker();}
+}
+window.addEventListener('scroll',onScroll,{passive:true});
+window.addEventListener('resize',onScroll);
+onScroll();
+
+/* ---------- PARALLAX BLOBS ---------- */
+var blobs=[].slice.call(document.querySelectorAll('.blob'));
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){
+  var raf=null;
+  window.addEventListener('scroll',function(){
+    if(raf)return;
+    raf=requestAnimationFrame(function(){
+      var y=window.scrollY;
+      blobs.forEach(function(b,i){ b.style.transform='translate3d(0,'+(y*(0.04+i%3*0.025)).toFixed(1)+'px,0)'; });
+      raf=null;
+    });
+  },{passive:true});
+}
+
+/* ---------- TEXT TO SPEECH ---------- */
+var synth=window.speechSynthesis;
+var ttsBar=document.getElementById('ttsBar'),ttsNow=document.getElementById('ttsNow');
+var voices=[];
+function loadVoices(){ voices=synth?synth.getVoices():[]; }
+if(synth){ loadVoices(); if(typeof synth.onvoiceschanged!=='undefined') synth.onvoiceschanged=loadVoices; }
+function pickVoice(lang){
+  if(!voices.length)loadVoices();
+  var l=(lang||'tr').toLowerCase().slice(0,2);
+  var exact=voices.filter(function(v){return v.lang&&v.lang.toLowerCase().replace('_','-').indexOf(l)===0;});
+  if(exact.length){
+    var loc=exact.filter(function(v){return v.localService;});
+    return (loc[0]||exact[0]);
+  }
+  if(l==='tr'){
+    var az=voices.filter(function(v){return v.lang&&v.lang.toLowerCase().indexOf('az')===0;});
+    if(az.length)return az[0];
+  }
+  return null;
+}
+function hasVoice(l){return !!pickVoice(l);}
+function speak(text,lang,btn,cb){
+  if(!synth){alert('Ваш браузер не поддерживает озвучку.');return;}
+  synth.cancel();
+  var u=new SpeechSynthesisUtterance(text);
+  var v=pickVoice(lang||'tr');
+  var L=(lang||'tr').slice(0,2);
+  if(v)u.voice=v; u.lang=v?v.lang:(L==='ru'?'ru-RU':'tr-TR');
+  u.rate=L==='ru'?1:.9; u.pitch=1;
+  ttsNow.textContent=(L==='ru'?'RU · ':'TR · ')+text; ttsBar.classList.add('show');
+  if(btn)btn.classList.add('playing');
+  u.onend=function(){ ttsBar.classList.remove('show'); if(btn)btn.classList.remove('playing'); if(cb)cb(); };
+  u.onerror=function(){ ttsBar.classList.remove('show'); if(btn)btn.classList.remove('playing'); };
+  synth.speak(u);
+  if(!state.listen){state.listen=true;save();paintTracker();}
+}
+document.getElementById('ttsStop').addEventListener('click',function(){
+  if(synth)synth.cancel(); ttsBar.classList.remove('show');
+  document.querySelectorAll('.tts.playing').forEach(function(b){b.classList.remove('playing');});
+  queue=[];
+});
+function bindTts(root){
+  (root||document).querySelectorAll('.tts').forEach(function(b){
+    if(b.dataset.bound)return; b.dataset.bound='1';
+    b.addEventListener('click',function(){ speak(b.dataset.say,b.dataset.lang||'tr',b); });
+  });
+}
+bindTts();
+
+/* ---------- EXAMPLES ---------- */
+var EX={
+  daily:[
+    ['Okumak için kütüphaneye gitti.','Он пошёл в библиотеку, чтобы почитать.','için'],
+    ['Kilo vermek için spor yapıyor.','Она занимается спортом, чтобы похудеть.','için'],
+    ['Erken kalkmak için alarm kurdu.','Он завёл будильник, чтобы встать рано.','için'],
+    ['Seni görmek için geldim.','Я приехал, чтобы увидеть тебя.','için'],
+    ['Geç kalmamak için taksiye bindim.','Я сел в такси, чтобы не опоздать.','için'],
+    ['Türkçe öğrenmek için İstanbul’a taşındım.','Я переехал в Стамбул, чтобы учить турецкий.','için']
+  ],
+  formal:[
+    ['Araştırma yapmak amacıyla şehre geldi.','Он приехал в город с целью провести исследование.','amacıyla'],
+    ['Bilgi almak amacıyla aradım.','Я позвонил, чтобы получить информацию.','amacıyla'],
+    ['Anlaşmayı imzalamak amacıyla toplandık.','Мы собрались с целью подписать соглашение.','amacıyla'],
+    ['Verileri korumak amacıyla yeni sistem kuruldu.','С целью защиты данных была установлена новая система.','amacıyla'],
+    ['Eğitim amacıyla yurt dışına gönderildi.','Его отправили за границу в целях обучения.','amacıyla'],
+    ['Riski azaltmak amacıyla önlem alındı.','С целью снизить риск были приняты меры.','amacıyla']
+  ]
+};
+var SPK='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.8-1-3.3-2.5-4v8c1.5-.7 2.5-2.2 2.5-4z"/></svg>';
+document.querySelectorAll('.ex-list').forEach(function(box){
+  var arr=EX[box.dataset.ex]||[];
+  box.innerHTML=arr.map(function(r){
+    var tr=r[0].replace(r[2],'<mark>'+r[2]+'</mark>');
+    return '<div class="ex"><button class="tts" data-say="'+r[0].replace(/"/g,'')+'" aria-label="Озвучить">'+SPK+'</button>'+
+           '<div class="ex-body"><div class="ex-tr">'+tr+'</div><div class="ex-ru">'+r[1]+'</div></div></div>';
+  }).join('');
+  bindTts(box);
+});
+var queue=[];
+document.getElementById('readAll').addEventListener('click',function(){
+  queue=EX.daily.concat(EX.formal).map(function(r){return r[0];});
+  (function next(){ if(!queue.length)return; var t=queue.shift(); speak(t,'tr',null,next); })();
+});
+
+/* ---------- STEPPER ---------- */
+var steps=[].slice.call(document.querySelectorAll('.step'));
+function paintSteps(){
+  steps.forEach(function(s,i){ s.classList.toggle('done',state.steps.indexOf(i)>-1); });
+}
+steps.forEach(function(s,i){
+  s.addEventListener('click',function(){
+    steps.forEach(function(x){x.classList.remove('on');});
+    s.classList.add('on');
+    if(state.steps.indexOf(i)<0){state.steps.push(i);save();}
+    paintSteps(); paintTracker();
+  });
+});
+paintSteps();
+
+/* ---------- TRAINER ---------- */
+var Q=[
+ {t:'choice',q:'Он пошёл в библиотеку, чтобы почитать.',h:'Выберите верный перевод.',
+  o:['Okumak için kütüphaneye gitti.','Okudum için kütüphaneye gitti.','Okumak kütüphaneye için gitti.','Okuma için kütüphaneye gitti.'],a:0,
+  e:'Перед için стоит только инфинитив: okumak. Спрягать глагол нельзя, порядок — цель, затем главная часть.'},
+ {t:'fill',q:'Seni ______ için geldim.',h:'Поставьте глагол görmek в нужной форме.',a:['görmek','gormek'],
+  e:'Основа gör- мягкая (ö), значит -mek: görmek için. «Я приехал, чтобы увидеть тебя».'},
+ {t:'build',q:'Соберите предложение',h:'«Я пошёл в магазин, чтобы купить хлеб».',
+  tok:['gittim','için','Ekmek','markete','almak'],a:'Ekmek almak için markete gittim',
+  e:'Цель идёт первой, место — потом, спрягаемый глагол — в самом конце.'},
+ {t:'choice',q:'konuş- (говорить)',h:'Какая форма правильная?',
+  o:['konuşmek için','konuşmak için','konuşmakiçin','konuştum için'],a:1,
+  e:'Последняя гласная основы — u, твёрдая. Значит -mak. И обязательно пробел перед için.'},
+ {t:'fill',q:'Geç ______ için erken çıktım.',h:'kalmak в отрицательной форме — «чтобы не опоздать».',a:['kalmamak'],
+  e:'Отрицание -ma- встаёт в основу: kal + ma + mak = kalmamak için. С amacıyla так почти не говорят.'},
+ {t:'choice',q:'Я жду, чтобы он пришёл.',h:'Подлежащие разные — будьте внимательны.',
+  o:['O gelmek için bekliyorum.','Gelmek için bekliyorum.','Onun gelmesi için bekliyorum.','Gelmek amacıyla bekliyorum.'],a:2,
+  e:'Жду я, приходит он. При разных подлежащих -mak için запрещён, берётся -ma + притяжательный: gelmesi için.'},
+ {t:'build',q:'Соберите предложение',h:'«Я переехал в Стамбул, чтобы учить турецкий».',
+  tok:['taşındım','Türkçe','için','İstanbul’a','öğrenmek'],a:'Türkçe öğrenmek için İstanbul’a taşındım',
+  e:'Объект цели (Türkçe) стоит перед своим инфинитивом, вся группа цели — перед главной частью.'},
+ {t:'choice',q:'Официальный отчёт компании.',h:'Какой вариант уместен в деловом тексте?',
+  o:['Verileri korumak için sistem kuruldu.','Verileri korumak amacıyla sistem kuruldu.','Verileri korumakiçin sistem kuruldu.','Veriler korumak amacıyla kuruldu.'],a:1,
+  e:'Оба первых грамматически верны, но в официальном регистре стандарт — amacıyla. В разговоре наоборот.'},
+ {t:'fill',q:'Bilgi ______ amacıyla aradım.',h:'almak в нужной форме.',a:['almak'],
+  e:'Перед amacıyla — та же инфинитивная форма, что и перед için: almak amacıyla.'},
+ {t:'choice',q:'Эта книга — для школы.',h:'Цель здесь предмет, а не действие.',
+  o:['Bu kitap okul olmak için.','Bu kitap okul için.','Bu kitap okulmak için.','Bu kitap okula amacıyla.'],a:1,
+  e:'Если цель выражена существительным, инфинитив не нужен: okul için. Аналогично eğitim amacıyla.'},
+ {t:'build',q:'Соберите предложение',h:'«Он выключил свет, чтобы дети уснули».',
+  tok:['ışığı','uyusun','Çocuklar','kapattı','diye'],a:'Çocuklar uyusun diye ışığı kapattı',
+  e:'Разные подлежащие плюс разговорный стиль — самая живая форма это «… uyusun diye».'},
+ {t:'fill',q:'Kilo ______ için spor yapıyor.',h:'vermek в нужной форме — «чтобы похудеть».',a:['vermek'],
+  e:'Kilo vermek — устойчивое «худеть». Основа ver- мягкая, поэтому -mek için.'}
+];
+var qi=0,ok=0,no=0,streak=0,answered={};
+var trBody=document.getElementById('trBody'),trDots=document.getElementById('trDots'),trStage=document.getElementById('trStage');
+if(state.trainer&&state.trainer.answered){answered=state.trainer.answered;ok=state.trainer.ok||0;no=state.trainer.no||0;}
+
+function norm(s){return (s||'').toLowerCase().replace(/[’'`]/g,'’').replace(/\s+/g,' ').trim();}
+function paintDots(){
+  trDots.innerHTML=Q.map(function(_,i){
+    var c=i===qi?'cur':(answered[i]===true?'ok':(answered[i]===false?'no':''));
+    return '<i class="'+c+'"></i>';
+  }).join('');
+  trStage.textContent='Задание '+(qi+1)+' из '+Q.length;
+  document.getElementById('trOk').textContent=ok;
+  document.getElementById('trNo').textContent=no;
+  document.getElementById('trStreak').textContent=streak;
+}
+function grade(good,q){
+  if(answered[qi]===undefined){
+    answered[qi]=good;
+    if(good){ok++;streak++;}else{no++;streak=0;}
+    state.trainer={answered:answered,ok:ok,no:no};
+    if(Object.keys(answered).length===Q.length){ state.best=Math.max(state.best||0,ok); }
+    save(); paintTracker();
+  }
+  var fb=trBody.querySelector('.fb');
+  fb.className='fb show '+(good?'good':'bad');
+  fb.innerHTML=(good?'<b>Верно.</b> ':'<b>Не так.</b> ')+q.e+(good?'':'<br><b>Правильно:</b> '+(q.t==='build'?q.a:(q.t==='fill'?q.a[0]:q.o[q.a])));
+  paintDots();
+}
+function render(){
+  var q=Q[qi],html='';
+  html+='<div class="q-type">'+(q.t==='choice'?'Выбор варианта':q.t==='fill'?'Впишите форму':'Соберите предложение')+'</div>';
+  html+='<div class="q-text">'+q.q+'</div><div class="q-hint">'+q.h+'</div>';
+  if(q.t==='choice'){
+    html+='<div class="opts">'+q.o.map(function(o,i){return '<button class="opt" data-i="'+i+'"><span class="k">'+'ABCD'[i]+'</span>'+o+'</button>';}).join('')+'</div>';
+  }else if(q.t==='fill'){
+    html+='<input class="fill-in" placeholder="Введите форму глагола…" autocomplete="off" spellcheck="false">';
+    html+='<div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-d" id="chk">Проверить</button><button class="btn btn-g" id="sayQ">🎧 Послушать</button></div>';
+  }else{
+    html+='<div class="build" id="slot"></div><div class="bank" id="bank">'+q.tok.map(function(t,i){return '<button class="tok" data-t="'+i+'">'+t+'</button>';}).join('')+'</div>';
+    html+='<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-d" id="chk">Проверить</button><button class="btn btn-g" id="clr">Очистить</button></div>';
+  }
+  html+='<div class="fb"></div>';
+  trBody.innerHTML=html;
+
+  if(q.t==='choice'){
+    trBody.querySelectorAll('.opt').forEach(function(b){
+      b.addEventListener('click',function(){
+        if(trBody.querySelector('.opt.locked'))return;
+        var i=+b.dataset.i,good=(i===q.a);
+        trBody.querySelectorAll('.opt').forEach(function(x){x.classList.add('locked');});
+        b.classList.add(good?'right':'wrong');
+        if(!good)trBody.querySelectorAll('.opt')[q.a].classList.add('right');
+        grade(good,q);
+        if(good)speak(q.o[q.a],'tr',null);
+      });
+    });
+  }else if(q.t==='fill'){
+    var inp=trBody.querySelector('.fill-in');
+    var check=function(){
+      var v=norm(inp.value); if(!v)return;
+      var good=q.a.some(function(a){return norm(a)===v;});
+      inp.classList.remove('right','wrong'); inp.classList.add(good?'right':'wrong');
+      grade(good,q);
+    };
+    trBody.querySelector('#chk').addEventListener('click',check);
+    inp.addEventListener('keydown',function(e){if(e.key==='Enter')check();});
+    trBody.querySelector('#sayQ').addEventListener('click',function(){
+      speak(q.q.replace('______',q.a[0]),'tr',null);
+    });
+    inp.focus({preventScroll:true});
+  }else{
+    var slot=trBody.querySelector('#slot'),bank=trBody.querySelector('#bank');
+    bank.addEventListener('click',function(e){
+      var b=e.target.closest('.tok'); if(!b||b.parentNode!==bank)return;
+      b.classList.add('in-slot'); slot.appendChild(b);
+    });
+    slot.addEventListener('click',function(e){
+      var b=e.target.closest('.tok'); if(!b)return;
+      b.classList.remove('in-slot'); bank.appendChild(b);
+    });
+    trBody.querySelector('#clr').addEventListener('click',function(){
+      [].slice.call(slot.children).forEach(function(b){b.classList.remove('in-slot');bank.appendChild(b);});
+    });
+    trBody.querySelector('#chk').addEventListener('click',function(){
+      var built=[].slice.call(slot.children).map(function(b){return b.textContent;}).join(' ');
+      if(!built)return;
+      var good=norm(built)===norm(q.a);
+      grade(good,q);
+      if(good)speak(q.a,'tr',null);
+    });
+  }
+  paintDots();
+}
+document.getElementById('trNext').addEventListener('click',function(){
+  if(qi<Q.length-1){qi++;render();}
+  else{
+    trBody.innerHTML='<div class="tr-final"><div class="big"><span>'+ok+'</span> / '+Q.length+'</div>'+
+      '<p style="color:var(--ink-mid);margin:10px 0 22px">'+(ok>=10?'Тема закрыта. Конструкция собирается автоматически.':ok>=7?'База есть. Слабое место — гармония и разные подлежащие. Пройдите ещё раз.':'Пока сыровато. Вернитесь к схеме из восьми шагов и прогоните тренажёр заново.')+'</p>'+
+      '<button class="btn btn-y" id="again">Пройти заново</button></div>';
+    document.getElementById('again').addEventListener('click',function(){
+      qi=0;ok=0;no=0;streak=0;answered={};state.trainer={};save();render();paintTracker();
+    });
+    trStage.textContent='Готово';
+  }
+});
+document.getElementById('trPrev').addEventListener('click',function(){ if(qi>0){qi--;render();} });
+render();
+
+/* ---------- VIDEO ANSWERS ---------- */
+document.querySelectorAll('.ans-btn').forEach(function(b){
+  b.addEventListener('click',function(){
+    var box=b.nextElementSibling,open=b.classList.toggle('open');
+    box.style.maxHeight=open?box.scrollHeight+'px':'0px';
+  });
+});
+document.querySelectorAll('.vid-thumb').forEach(function(a){
+  a.addEventListener('click',function(){ if(!state.video){state.video=true;save();paintTracker();} });
+});
+document.querySelectorAll('.vid-thumb img').forEach(function(img){
+  img.addEventListener('error',function(){
+    img.style.display='none';
+    img.parentNode.style.background='linear-gradient(135deg,#FFD9DD,#EDEDF5)';
+  });
+});
+
+/* ---------- TRACKER ---------- */
+var ringFg=document.getElementById('ringFg'),ringPct=document.getElementById('ringPct');
+function paintTracker(){
+  var done={
+    read:!!state.read,
+    steps:(state.steps||[]).length>=8,
+    listen:!!state.listen,
+    trainer:state.trainer&&state.trainer.answered&&Object.keys(state.trainer.answered).length===Q.length,
+    perfect:(state.trainer&&state.trainer.ok>=10)||(state.best||0)>=10,
+    video:!!state.video
+  };
+  var n=0;
+  document.querySelectorAll('.tk-item').forEach(function(it){
+    var d=!!done[it.dataset.k]; it.classList.toggle('done',d); if(d)n++;
+  });
+  var p=Math.round(n/6*100);
+  ringPct.textContent=p+'%';
+  ringFg.style.strokeDashoffset=283-283*p/100;
+}
+document.getElementById('tkReset').addEventListener('click',function(){
+  state={steps:[],trainer:{},best:0,listen:false,read:false,video:false};save();
+  qi=0;ok=0;no=0;streak=0;answered={};
+  steps.forEach(function(s){s.classList.remove('done','on');});
+  render();paintTracker();
+});
+paintTracker();
+
+/* ---------- RU BUTTONS ON EVERY EXAMPLE ---------- */
+var SPK_RU='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.8-1-3.3-2.5-4v8c1.5-.7 2.5-2.2 2.5-4z"/></svg>';
+function addRuButtons(){
+  document.querySelectorAll('.ex').forEach(function(ex){
+    if(ex.dataset.ru)return;
+    var ru=ex.querySelector('.ex-ru'), tr=ex.querySelector('.tts');
+    if(!ru||!tr)return;
+    ex.dataset.ru='1';
+    var b=document.createElement('button');
+    b.className='tts tts-ru'; b.setAttribute('aria-label','Озвучить перевод');
+    b.dataset.say=ru.textContent.trim(); b.dataset.lang='ru';
+    b.innerHTML=SPK_RU;
+    tr.parentNode.insertBefore(b,tr.nextSibling);
+  });
+  bindTts();
+}
+addRuButtons();
+
+/* ---------- VOICE STATUS ---------- */
+function paintVoices(){
+  var box=document.getElementById('vstat'); if(!box)return;
+  var tr=pickVoice('tr'), ru=pickVoice('ru');
+  box.innerHTML=
+    '<span class="vpill '+(tr?'ok':'no')+'"><span class="d"></span>Турецкий: '+(tr?tr.name.slice(0,28):'системного голоса нет')+'</span>'+
+    '<span class="vpill '+(ru?'ok':'no')+'"><span class="d"></span>Русский: '+(ru?ru.name.slice(0,28):'системного голоса нет')+'</span>'+
+    (tr?'':'<span class="vpill" style="color:var(--ink-soft);font-weight:600">Турецкий всё равно прозвучит запасным голосом. Чтобы включить настоящий: Параметры → Время и язык → Речь → Добавить голоса → Türkçe</span>');
+}
+(function(){
+  var host=document.getElementById('readAll');
+  if(host){
+    var d=document.createElement('div'); d.className='vstat'; d.id='vstat';
+    host.parentNode.appendChild(d);
+  }
+  paintVoices();
+  if(synth&&typeof synth.onvoiceschanged!=='undefined'){
+    var prev=synth.onvoiceschanged;
+    synth.onvoiceschanged=function(){ loadVoices(); if(prev)prev(); paintVoices(); };
+  }
+  setTimeout(function(){loadVoices();paintVoices();},900);
+})();
+
+/* ---------- LIVE BUILDER (8 STAGES) ---------- */
+var VERBS=[
+ {v:'gitmek',ru:'идти',stem:'git',vow:'i',hard:false,
+  pos:['evden erken çıktım','я рано вышел из дома','пойти'],
+  neg:['bir bahane uydurdum','я выдумал отговорку','не идти']},
+ {v:'görmek',ru:'видеть',stem:'gör',vow:'ö',hard:false,
+  pos:['İstanbul’a geldim','я приехал в Стамбул','увидеть'],
+  neg:['perdeyi kapattım','я закрыл штору','не видеть']},
+ {v:'gelmek',ru:'приходить',stem:'gel',vow:'e',hard:false,
+  pos:['bilet aldım','я купил билет','приехать'],
+  neg:['işi bahane ettim','я сослался на работу','не приходить']},
+ {v:'öğrenmek',ru:'учить',stem:'öğren',vow:'e',hard:false,
+  pos:['kursa yazıldım','я записался на курс','выучить'],
+  neg:['dersi bıraktım','я бросил занятия','не учить']},
+ {v:'almak',ru:'брать',stem:'al',vow:'a',hard:true,
+  pos:['markete uğradım','я зашёл в магазин','купить'],
+  neg:['cüzdanımı evde bıraktım','я оставил кошелёк дома','не покупать']},
+ {v:'okumak',ru:'читать',stem:'oku',vow:'u',hard:true,
+  pos:['kütüphaneye gittim','я пошёл в библиотеку','почитать'],
+  neg:['kitabı kapattım','я закрыл книгу','не читать']},
+ {v:'uyumak',ru:'спать',stem:'uyu',vow:'u',hard:true,
+  pos:['ışığı kapattım','я выключил свет','поспать'],
+  neg:['bir kahve içtim','я выпил кофе','не уснуть']},
+ {v:'çalışmak',ru:'работать',stem:'çalış',vow:'ı',hard:true,
+  pos:['sessiz bir yer buldum','я нашёл тихое место','поработать'],
+  neg:['izin aldım','я взял отгул','не работать']}
+];
+var bdI=0,bdPol='pos',bdReg='icin',bdTimer=null;
+var bdTrack=document.getElementById('bdTrack');
+if(bdTrack){
+  var chips=document.getElementById('bdVerbs');
+  chips.innerHTML=VERBS.map(function(v,i){
+    return '<button class="vchip'+(i===0?' on':'')+'" data-i="'+i+'">'+v.v+'<small>'+v.ru+'</small></button>';
+  }).join('');
+  chips.addEventListener('click',function(e){
+    var b=e.target.closest('.vchip'); if(!b)return;
+    chips.querySelectorAll('.vchip').forEach(function(x){x.classList.remove('on');});
+    b.classList.add('on'); bdI=+b.dataset.i; runBuilder();
+  });
+  ['bdPol','bdReg'].forEach(function(id){
+    var t=document.getElementById(id);
+    t.addEventListener('click',function(e){
+      var b=e.target.closest('button'); if(!b)return;
+      t.querySelectorAll('button').forEach(function(x){x.classList.remove('on');});
+      b.classList.add('on');
+      if(id==='bdPol')bdPol=b.dataset.v; else bdReg=b.dataset.v;
+      runBuilder();
+    });
+  });
+  document.getElementById('bdReplay').addEventListener('click',runBuilder);
+}
+function bdData(){
+  var v=VERBS[bdI], soft=!v.hard;
+  var negAff=soft?'me':'ma', infAff=soft?'mek':'mak';
+  var inf=bdPol==='neg'?(v.stem+negAff+infAff):v.v;
+  var post=bdReg==='icin'?'için':'amacıyla';
+  var m=bdPol==='neg'?v.neg:v.pos;
+  var tr=inf.charAt(0).toLocaleUpperCase('tr')+inf.slice(1)+' '+post+' '+m[0]+'.';
+  var ru=m[1].charAt(0).toUpperCase()+m[1].slice(1)+', '+(bdReg==='icin'?'чтобы ':'с целью ')+m[2]+'.';
+  return {v:v,soft:soft,negAff:negAff,infAff:infAff,inf:inf,post:post,tr:tr,ru:ru,goalTr:inf+' '+post,main:m[0]};
+}
+function runBuilder(){
+  if(!bdTrack)return;
+  var d=bdData();
+  var rows=[
+    ['Берём глагол','<b>'+d.v.v+'</b> <span style="color:var(--ink-soft);font-weight:500">— '+d.v.ru+'</span>'],
+    ['Подлежащее одно','действует и хочет результата <b>один</b> человек ✓'],
+    ['Отрезаем окончание','<span class="dim">'+d.v.v.slice(d.v.stem.length)+'</span> → основа <b>'+d.v.stem+'-</b>'],
+    ['Последняя гласная основы','<b class="hi">'+d.v.vow+'</b>'],
+    ['Ряд гласной',d.soft?'<b>мягкий</b> → аффикс <span class="hi">-mek</span>':'<b>твёрдый</b> → аффикс <span class="hi">-mak</span>'],
+    ['Отрицание',bdPol==='neg'?d.v.stem+' + <span class="hi">'+d.negAff+'</span> + '+d.infAff+' → <b>'+d.inf+'</b>':'не нужно → <b>'+d.inf+'</b>'],
+    ['Послелог','<b>'+d.inf+'</b> <span class="add">'+d.post+'</span>'],
+    ['Собираем','<b>'+d.goalTr+'</b> + '+d.main]
+  ];
+  bdTrack.innerHTML=rows.map(function(r,i){
+    return '<div class="bstep" data-i="'+i+'"><div class="bstep-n">'+(i+1)+'</div>'+
+           '<div class="bstep-c"><div class="bstep-t">'+r[0]+'</div><div class="bstep-v">'+r[1]+'</div></div></div>';
+  }).join('');
+  document.getElementById('bdTr').innerHTML=d.tr.replace(d.post,'<span class="g">'+d.post+'</span>');
+  document.getElementById('bdRu').textContent=d.ru;
+  var w=document.getElementById('bdWarn');
+  if(bdPol==='neg'&&bdReg==='amac'){
+    w.innerHTML='⚠️ Так почти не говорят: отрицательная цель живёт с <b>için</b>. Правильнее — <b>'+d.inf+' için</b>.';
+    w.classList.add('show');
+  }else if(bdReg==='amac'){
+    w.innerHTML='ℹ️ Официальный регистр. В живой речи здесь скажут <b>'+d.inf+' için</b>.';
+    w.classList.add('show');
+  }else w.classList.remove('show');
+
+  if(bdTimer)clearInterval(bdTimer);
+  var els=[].slice.call(bdTrack.querySelectorAll('.bstep')),k=0;
+  var fast=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(fast){els.forEach(function(e){e.classList.add('pass');});return;}
+  bdTimer=setInterval(function(){
+    if(k>0)els[k-1].classList.replace('live','pass');
+    if(k>=els.length){clearInterval(bdTimer);bdTimer=null;return;}
+    els[k].classList.add('live'); k++;
+  },260);
+}
+if(bdTrack){
+  runBuilder();
+  document.getElementById('bdSayTr').addEventListener('click',function(){speak(bdData().tr,'tr',null);});
+  document.getElementById('bdSayRu').addEventListener('click',function(){speak(bdData().ru,'ru',null);});
+}
+
+/* ---------- KEYBOARD ---------- */
+document.addEventListener('keydown',function(e){
+  if(e.target.tagName==='INPUT')return;
+  if(e.key==='ArrowRight')document.getElementById('trNext').click();
+  if(e.key==='ArrowLeft')document.getElementById('trPrev').click();
+});
+})();
+</script>
+</body>
+</html>
